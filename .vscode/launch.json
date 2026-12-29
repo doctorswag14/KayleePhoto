@@ -10,7 +10,7 @@
                 "http-server",
                 "-p", "8081"
             ],
-            "cwd": "${workspaceFolder}/KayleePhotoFrontend",
+            "cwd": "${workspaceFolder}",
             "stopOnEntry": false,
             "console": "integratedTerminal",
             "env": {
