@@ -1,0 +1,15 @@
+/* Added by the Pi agent. Only affects screens 768px and narrower. */
+@media (max-width: 768px) {
+  img, video, iframe, table { max-width: 100%; }
+  nav img, header img, .navbar img {
+    height: auto !important; max-height: 120px !important; max-width: 45% !important;
+  }
+  nav a, .dropdown-item, #slideMenu a {
+    min-height: 44px; display: flex; align-items: center; justify-content: center;
+  }
+  button, .btn, .navbar-toggler, input:not([type=checkbox]):not([type=radio]), select {
+    min-height: 44px; min-width: 44px;
+  }
+  input, select, textarea { font-size: 16px !important; }
+  footer a { display: inline-block; min-width: 44px; min-height: 44px; line-height: 44px; text-align: center; }
+}
